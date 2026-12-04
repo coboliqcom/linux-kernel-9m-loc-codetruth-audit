@@ -1,6 +1,10 @@
 From: DecodeIQ CodeTruth Security Research <research@coboliq.com>
 Subject: [PATCH] i40e: compare DCB config structs instead of stack pointer addresses
-X-Courtesy: C Hardening & Bug Hunting -- Courtesy of Cobol.IQ / Decode.IQ IT Team
+X-DecodeIQ-Engine: DecodeIQ CodeTruth Engine v0.9.1 (35 Rules, Zero-LLM, 100% Air-Gapped)
+X-Audit-Repository: https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit
+X-Upstream-Commit: 5dff0c81e94cd72d52bdfbb6044462c1be10f8d0
+X-AWS-Marketplace: https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls
+X-File-Role: Minimal verified mainline fix for Intel i40e CWE-467 memcmp pointer-size bug
 X-DecodeIQ-Engine: DecodeIQ CodeTruth Engine v0.9.1 (35 Rules, Zero-LLM, 100% Air-Gapped)
 X-Audit-Repository: https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit
 X-Upstream-Commit: 5dff0c81e94cd72d52bdfbb6044462c1be10f8d0

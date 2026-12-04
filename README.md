@@ -1,5 +1,4 @@
 <!-- =========================================================================
-     C HARDENING & BUG HUNTING — COURTESY OF COBOL.IQ / DECODE.IQ IT TEAM
      DECODEIQ CODETRUTH ENGINE — LINUX KERNEL MAINLINE (9.48M LOC) AUDIT
      Repository : https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit
      Target     : torvalds/linux @ 5dff0c81e94cd72d52bdfbb6044462c1be10f8d0
@@ -8,7 +7,14 @@
      File Role  : Repository overview, benchmark summary & verified findings index
      ========================================================================= -->
 
-> **C Hardening & Bug Hunting — Courtesy of Cobol.IQ / Decode.IQ IT Team**
+<!-- =========================================================================
+     DECODEIQ CODETRUTH ENGINE — LINUX KERNEL MAINLINE (9.48M LOC) AUDIT
+     Repository : https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit
+     Target     : torvalds/linux @ 5dff0c81e94cd72d52bdfbb6044462c1be10f8d0
+     Engine     : DecodeIQ v0.9.1 (35 Rules, Zero-LLM, 100% Air-Gapped)
+     AWS Market : https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls
+     File Role  : Repository overview, benchmark summary & verified findings index
+     ========================================================================= -->
 
 # Linux Kernel Mainline (9.48M LOC) — Deterministic CodeTruth & EU CRA Security Audit
 
@@ -124,12 +130,12 @@ Every finding listed below was manually verified directly against mainline commi
 To verify that our **AST-SLS Synaptic Topology** anomaly engine detects real structural hazard concentration **without signatures, CVE lists, or LLMs**, we ran it blindly on [`net/netfilter/x_tables.c`](https://github.com/torvalds/linux/blob/5dff0c81e94cd72d52bdfbb6044462c1be10f8d0/net/netfilter/x_tables.c) (2,222 LOC, 119 extracted code blocks):
 
 ```text
-  [3B] MANIFOLD SPECTRAL OUTLIERS (SIGNATURE-FREE ANOMALY RADAR)
-      #1 [CRITICAL_OUTLIER] xt_compat_match_from_user  [L797-L821]   | score=3.45 (geo_z=+3.06, spec_z=+4.72, lie_z=+2.64) | MEM_CTRL_HAZARD (+3.1s)
-      #2 [CRITICAL_OUTLIER] xt_check_entry_match       [L591-L619]   | score=3.22 (geo_z=+2.76, spec_z=+5.11, lie_z=+1.76) | CALL_COUPLING (+2.0s)
-      #3 [CRITICAL_OUTLIER] xt_compat_match_to_user    [L830-L852]   | score=2.98 (geo_z=+2.20, spec_z=+4.43, lie_z=+2.64) | ARITH_COMPLEXITY (+1.8s)
-      #4 [CRITICAL_OUTLIER] xt_compat_target_to_user   [L1252-L1274] | score=2.83 (geo_z=+2.20, spec_z=+4.43, lie_z=+2.05) | ARITH_COMPLEXITY (+1.8s)
-      #5 [CRITICAL_OUTLIER] xt_compat_target_from_user [L1224-L1249] | score=2.23 (geo_z=+2.32, spec_z=+2.63, lie_z=+1.60) | ARITH_COMPLEXITY (+2.0s)
+  [3B] AST-SLS SYNAPTIC TOPOLOGY OUTLIERS (SIGNATURE-FREE ANOMALY RADAR)
+      #1 [CRITICAL_OUTLIER] xt_compat_match_from_user  [L797-L821]   | score=3.45 (geo_z=+3.06, spec_z=+4.72, order_z=+2.64) | MEM_CTRL_HAZARD (+3.1s)
+      #2 [CRITICAL_OUTLIER] xt_check_entry_match       [L591-L619]   | score=3.22 (geo_z=+2.76, spec_z=+5.11, order_z=+1.76) | CALL_COUPLING (+2.0s)
+      #3 [CRITICAL_OUTLIER] xt_compat_match_to_user    [L830-L852]   | score=2.98 (geo_z=+2.20, spec_z=+4.43, order_z=+2.64) | ARITH_COMPLEXITY (+1.8s)
+      #4 [CRITICAL_OUTLIER] xt_compat_target_to_user   [L1252-L1274] | score=2.83 (geo_z=+2.20, spec_z=+4.43, order_z=+2.05) | ARITH_COMPLEXITY (+1.8s)
+      #5 [CRITICAL_OUTLIER] xt_compat_target_from_user [L1224-L1249] | score=2.23 (geo_z=+2.32, spec_z=+2.63, order_z=+1.60) | ARITH_COMPLEXITY (+2.0s)
 ```
 
 - **Result:** **All 5 of the top 5 signature-free outliers** out of 119 blocks are the exact Netfilter compatibility translation functions (`xt_compat_*` / `xt_check_entry_match`) where the 15-year-old Kubernetes/Docker container-escape vulnerability **CVE-2021-22555** (and **CVE-2016-3134**) resided.

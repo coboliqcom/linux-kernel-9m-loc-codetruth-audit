@@ -1,5 +1,4 @@
 <!-- =========================================================================
-     C HARDENING & BUG HUNTING — COURTESY OF COBOL.IQ / DECODE.IQ IT TEAM
      DECODEIQ CODETRUTH ENGINE — LINUX KERNEL MAINLINE (9.48M LOC) AUDIT
      Repository : https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit
      Target     : torvalds/linux @ 5dff0c81e94cd72d52bdfbb6044462c1be10f8d0
@@ -8,7 +7,18 @@
      File Role  : Line-by-line verified forensic dossier with upstream permalinks
      ========================================================================= -->
 
-> **C Hardening & Bug Hunting — Courtesy of Cobol.IQ / Decode.IQ IT Team** | **Decode.IQ CodeTruth Engine (100% Air-Gapped, Zero-LLM)** | [coboliq.com](https://coboliq.com) | [AWS Marketplace (`$1,000/mo`)](https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls) | [Back to README](../README.md)
+> **Decode.IQ CodeTruth Engine (100% Air-Gapped, Zero-LLM)** | [coboliq.com](https://coboliq.com) | [AWS Marketplace (`$1,000/mo`)](https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls) | [Back to README](../README.md)
+
+<!-- =========================================================================
+     DECODEIQ CODETRUTH ENGINE — LINUX KERNEL MAINLINE (9.48M LOC) AUDIT
+     Repository : https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit
+     Target     : torvalds/linux @ 5dff0c81e94cd72d52bdfbb6044462c1be10f8d0
+     Engine     : DecodeIQ v0.9.1 (35 Rules, Zero-LLM, 100% Air-Gapped)
+     AWS Market : https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls
+     File Role  : Line-by-line verified forensic dossier with upstream permalinks
+     ========================================================================= -->
+
+> **Decode.IQ CodeTruth Engine (100% Air-Gapped, Zero-LLM)** | [coboliq.com](https://coboliq.com) | [AWS Marketplace (`$1,000/mo`)](https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls) | [Back to README](../README.md)
 
 # Line-by-Line Verified Forensic Dossier — Linux Kernel Mainline (`5dff0c81`)
 

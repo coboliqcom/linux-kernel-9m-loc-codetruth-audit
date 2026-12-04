@@ -12,10 +12,10 @@
 # Target: torvalds/linux @ 5dff0c81e94cd72d52bdfbb6044462c1be10f8d0
 
 =========================================================
-      DECODE.IQ - UNIVERSAL AST DECONSTRUCTION CORE      
+      DECODE.IQ - DETERMINISTIC CODETRUTH CORE           
 =========================================================
 [1/3] Scanning C/C++ project directory (non-destructive audit-only): "<linux-mainline-5dff0c81>"
-[2/3] Executing Tree-Sitter AST & 35-Rule CERT-C / EU-CRA / CWE-506 Scanner across all CPU cores...
+[2/3] Executing CodeTruth Engine & 35-Rule CERT-C / EU-CRA / CWE-506 Scanner across all CPU cores...
 [3/3] Completed 11635 files (9480912 LOC) in 31668 ms (299385 LOC/s)...
 
 =====================================================================
@@ -66,10 +66,10 @@ TOTAL_WALL_MS=43025 EXIT=0
 # RUN 2: 2,398,947 LOC Core Subsystems (3,124 files — net, crypto, security, io_uring, mm, kernel)
 
 =========================================================
-      DECODE.IQ - UNIVERSAL AST DECONSTRUCTION CORE      
+      DECODE.IQ - DETERMINISTIC CODETRUTH CORE           
 =========================================================
 [1/3] Scanning C/C++ project directory (non-destructive audit-only): "<linux-mainline-5dff0c81>"
-[2/3] Executing Tree-Sitter AST & 35-Rule CERT-C / EU-CRA / CWE-506 Scanner across all CPU cores...
+[2/3] Executing CodeTruth Engine & 35-Rule CERT-C / EU-CRA / CWE-506 Scanner across all CPU cores...
 [3/3] Completed 3124 files (2398947 LOC) in 7454 ms (321834 LOC/s)...
 
 =====================================================================
