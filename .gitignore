@@ -1,0 +1,5 @@
+# C Hardening & Bug Hunting -- Courtesy of Cobol.IQ / Decode.IQ IT Team
+*.sarif
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,48 @@
+# ============================================================================
+# C Hardening & Bug Hunting -- Courtesy of Cobol.IQ / Decode.IQ IT Team
+# DECODEIQ CODETRUTH ENGINE -- LINUX KERNEL MAINLINE (9.48M LOC) AUDIT
+# Repository : https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit
+# Target     : torvalds/linux @ 5dff0c81e94cd72d52bdfbb6044462c1be10f8d0
+# Engine     : DecodeIQ v0.9.1 (35 Rules, Zero-LLM, 100% Air-Gapped)
+# AWS Market : https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls
+# File Role  : Signature-free AST-SLS Synaptic Topology outlier audit of net/netfilter/x_tables.c (5/5 CVE-2021-22555 surface)
+# ============================================================================
+
+Command exited with code 0.
+
+Command output:
+=========================================================
+      DECODE.IQ - UNIVERSAL AST DECONSTRUCTION CORE      
+=========================================================
+
+================================================================================
+    DECODE.IQ - CODE-TO-MANIFOLD JUMP DETECTOR & NORMALIZATION AUDIT
+================================================================================
+  File Analyzed:         x_tables.c
+  Language Profile:      C
+  Extracted Code Blocks: 119
+  Jump Delta Threshold:  0.65
+  Jumps Detected:        39 (Critical: 18)
+  Overall Verdict:       CRITICAL_STRUCTURAL_BREAK
+--------------------------------------------------------------------------------
+  [1] LIE-COMMUTATIVE GATE ROUTING SUMMARY
+      Transitions Evaluated: 118 | Fast-Lane: 0 | BCH-2: 9 | Dense GEMM: 109
+      Matrix Ops Suppressed: 9 (5.0% theoretical compute saved)
+  [1B] SASAKI GATE & EXECUTION ORDERABILITY (PARALLEL vs SEQUENTIAL)
+      Transitions: 118 | Parallel-Safe (Gate Closed): 4 (3.4%) | Order-Sensitive (Gate Open): 114
+      Max Lie Generated Element Norm ||Z(A,B) - Z(B,A)||: 22.58603
+--------------------------------------------------------------------------------
+  [2] NORMALIZATION & ALGEBRAIC REDUCTION AUDIT
+      Original Lines: 2222 -> Normalized Lines: 2222 (0.0% relic reduction, 0 relics stripped)
+      Lineage Fields Tracked: 0 (Conflicts: 0) | Algebraic Reductions: 0
+      Spectral Drift Post-Norm: 0.000000 | Semantic Delta: 0.000000 | Invariant Preserved: true
+--------------------------------------------------------------------------------
+  [3] BLOCK TRANSITIONS (118 evaluated transitions; abbreviated for readability — see [3B] Outliers below)
+  [3B] MANIFOLD SPECTRAL OUTLIERS (SIGNATURE-FREE ANOMALY RADAR)
+      #1 [CRITICAL_OUTLIER] xt_compat_match_from_user [L797-L821] | score=3.45 (geo_z=+3.06, spec_z=+4.72, lie_z=+2.64) | d=2.70 sloss=2137.1 gen=22.59 | axes=[MEM_CTRL_HAZARD (+3.1s), ARITH_COMPLEXITY (+2.0s)]
+      #2 [CRITICAL_OUTLIER] xt_check_entry_match [L591-L619] | score=3.22 (geo_z=+2.76, spec_z=+5.11, lie_z=+1.76) | d=2.56 sloss=2300.3 gen=18.55 | axes=[CALL_COUPLING (+2.0s), ARITH_COMPLEXITY (+1.8s), LOOPS (+1.6s)]
+      #3 [CRITICAL_OUTLIER] xt_compat_match_to_user [L830-L852] | score=2.98 (geo_z=+2.20, spec_z=+4.43, lie_z=+2.64) | d=2.29 sloss=2017.1 gen=22.59 | axes=[ARITH_COMPLEXITY (+1.8s), CALL_COUPLING (+1.5s), BRANCHING (+1.5s)]
+      #4 [CRITICAL_OUTLIER] xt_compat_target_to_user [L1252-L1274] | score=2.83 (geo_z=+2.20, spec_z=+4.43, lie_z=+2.05) | d=2.29 sloss=2017.1 gen=19.85 | axes=[ARITH_COMPLEXITY (+1.8s), CALL_COUPLING (+1.5s), BRANCHING (+1.5s)]
+      #5 [CRITICAL_OUTLIER] xt_compat_target_from_user [L1224-L1249] | score=2.23 (geo_z=+2.32, spec_z=+2.63, lie_z=+1.60) | d=2.35 sloss=1279.1 gen=17.82 | axes=[ARITH_COMPLEXITY (+2.0s), MEM_CTRL_HAZARD (+1.9s)]
+================================================================================
+

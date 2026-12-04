@@ -1,0 +1,229 @@
+{
+  "_header": {
+    "banner": "C Hardening & Bug Hunting -- Courtesy of Cobol.IQ / Decode.IQ IT Team",
+    "project": "DECODEIQ CODETRUTH ENGINE -- LINUX KERNEL MAINLINE (9.48M LOC) AUDIT",
+    "repository": "https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit",
+    "target": "torvalds/linux @ 5dff0c81e94cd72d52bdfbb6044462c1be10f8d0",
+    "engine": "DecodeIQ v0.9.1 (35 Rules, Zero-LLM, 100% Air-Gapped)",
+    "aws_marketplace": "https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls",
+    "file_role": "Machine-readable verified benchmark, subsystem, rule, and outlier metrics"
+  },
+  "audit_date_utc": "2026-12-04",
+  "engine": "DecodeIQ Deterministic CodeTruth Engine v0.9.1 (35 Rules, Zero-LLM, 100% Air-Gapped)",
+  "upstream_target": {
+    "repository": "https://github.com/torvalds/linux",
+    "commit_sha": "5dff0c81e94cd72d52bdfbb6044462c1be10f8d0",
+    "commit_subject": "Merge tag 'for-linus' of git://git.kernel.org/pub/scm/virt/kvm/kvm",
+    "subsystems": [
+      "fs",
+      "drivers/net",
+      "net",
+      "crypto",
+      "security",
+      "io_uring",
+      "mm",
+      "kernel"
+    ]
+  },
+  "benchmark_9_48m_loc": {
+    "files_scanned": 11635,
+    "total_lines": 9480912,
+    "scan_duration_ms": 31668,
+    "throughput_loc_per_sec": 299385,
+    "total_wall_ms_including_sarif_and_cra_pack": 43025,
+    "parser_crashes": 0,
+    "exit_code": 0,
+    "total_findings": 111624,
+    "severity_breakdown": {
+      "critical": 1690,
+      "high": 14071,
+      "medium": 95863,
+      "low": 0
+    },
+    "cwe_506_backdoor_false_positives": 0,
+    "cwe_467_sizeof_pointer_mismatch_hits": 2,
+    "cwe_467_verified_true_positives": 2,
+    "by_subsystem": {
+      "drivers/net": {
+        "total": 61847,
+        "error": 10782,
+        "warning": 51065
+      },
+      "fs": {
+        "total": 18789,
+        "error": 1804,
+        "warning": 16985
+      },
+      "net": {
+        "total": 15760,
+        "error": 1667,
+        "warning": 14093
+      },
+      "kernel": {
+        "total": 8264,
+        "error": 809,
+        "warning": 7455
+      },
+      "mm": {
+        "total": 3891,
+        "error": 426,
+        "warning": 3465
+      },
+      "security": {
+        "total": 1683,
+        "error": 144,
+        "warning": 1539
+      },
+      "crypto": {
+        "total": 979,
+        "error": 122,
+        "warning": 857
+      },
+      "io_uring": {
+        "total": 411,
+        "error": 7,
+        "warning": 404
+      }
+    },
+    "by_rule": {
+      "CERT-C-EXP33-UNINITIALIZED-VARIABLE": 94283,
+      "CERT-C-ARR30-UNCHECKED-NEGATIVE-INDEX": 7378,
+      "C99-UB-SHIFT-SIGNED-OVERFLOW": 2322,
+      "CERT-C-INT02-SIGNED-UNSIGNED-COMPARE-WRAP": 1369,
+      "CERT-C-INT33-UNCHECKED-DIV-MOD-ZERO": 1169,
+      "CERT-C-STR31-INSECURE-SPRINTF": 1148,
+      "CERT-C-INT31-IMPLICIT-NARROWING": 938,
+      "CERT-C-INT31-NARROW-OFFSET-TRUNCATION": 719,
+      "CERT-C-INT34-INVALID-SHIFT-AMOUNT": 653,
+      "CERT-C-MSC06-DEAD-STORE-MEMSET-SECRET": 424,
+      "CWE-208-NON-CONST-TIME-SECRET-MEMCMP": 296,
+      "MISRA-C-16.3-UNINTENDED-SWITCH-FALLTHROUGH": 237,
+      "CERT-C-STR31-INSECURE-STRCPY": 195,
+      "CPP-MODERNIZE-TAGGED-UNION-HEAP-POINTERS": 109,
+      "CERT-C-FIO30-NONLITERAL-FORMAT-STRING": 94,
+      "CERT-C-MEM35-ALLOC-MUL-OVERFLOW": 61,
+      "CERT-C-STR31-INSECURE-STRCAT": 60,
+      "C-BUGDOOR-SELF-REFERENCING-UNINITIALIZED": 44,
+      "CERT-C-MEM31-UNCHECKED-MALLOC-NULL": 37,
+      "CERT-C-INT32-SIGNED-OVERFLOW-ARITH": 28,
+      "CERT-C-MEM30-DOUBLE-FREE": 21,
+      "CERT-C-STR31-UNBOUNDED-SCANF-STRING": 21,
+      "CERT-C-MEM30-DANGLING-POINTER-FREE": 15,
+      "CERT-C-MEM35-SIZEOF-POINTER-MISMATCH": 2,
+      "CERT-C-ERR33-UNCHECKED-SECURITY-RETURN": 1
+    }
+  },
+  "benchmark_2_4m_core_calibration": {
+    "files_scanned": 3124,
+    "total_lines": 2398947,
+    "v1_scan_ms": 9485,
+    "v1_throughput_loc_per_sec": 252920,
+    "v1_critical": 674,
+    "v1_high": 2870,
+    "v2_scan_ms": 7454,
+    "v2_throughput_loc_per_sec": 321834,
+    "v2_total_wall_ms": 10760,
+    "v2_critical": 412,
+    "v2_high": 2763,
+    "critical_noise_reduction_pct": 38.9,
+    "rule_deltas": {
+      "C-BUGDOOR-SELF-REFERENCING-UNINITIALIZED": {
+        "v1": 147,
+        "v2": 12,
+        "delta": -135
+      },
+      "CERT-C-DCL30-RETURN-LOCAL-STACK-ADDR": {
+        "v1": 1,
+        "v2": 0,
+        "delta": -1
+      },
+      "CERT-C-INT31-IMPLICIT-NARROWING": {
+        "v1": 105,
+        "v2": 104,
+        "delta": -1
+      },
+      "CERT-C-INT31-NARROW-OFFSET-TRUNCATION": {
+        "v1": 119,
+        "v2": 118,
+        "delta": -1
+      },
+      "CERT-C-MEM30-DOUBLE-FREE": {
+        "v1": 29,
+        "v2": 6,
+        "delta": -23
+      },
+      "CERT-C-MEM31-UNCHECKED-MALLOC-NULL": {
+        "v1": 20,
+        "v2": 16,
+        "delta": -4
+      },
+      "CERT-C-MEM35-SIZEOF-POINTER-MISMATCH": {
+        "v1": 1,
+        "v2": 0,
+        "delta": -1
+      },
+      "CERT-C-MSC24-OBSOLETE-GETS": {
+        "v1": 101,
+        "v2": 0,
+        "delta": -101
+      },
+      "CPP-MODERNIZE-TAGGED-UNION-HEAP-POINTERS": {
+        "v1": 121,
+        "v2": 19,
+        "delta": -102
+      }
+    }
+  },
+  "signature_free_synaptic_topology_xtables": {
+    "target_file": "net/netfilter/x_tables.c",
+    "lines": 2222,
+    "code_blocks": 119,
+    "top_5_outliers": [
+      {
+        "rank": 1,
+        "function": "xt_compat_match_from_user",
+        "lines": "L797-L821",
+        "score": 3.45,
+        "geo_z": 3.06,
+        "spec_z": 4.72,
+        "lie_z": 2.64
+      },
+      {
+        "rank": 2,
+        "function": "xt_check_entry_match",
+        "lines": "L591-L619",
+        "score": 3.22,
+        "geo_z": 2.76,
+        "spec_z": 5.11,
+        "lie_z": 1.76
+      },
+      {
+        "rank": 3,
+        "function": "xt_compat_match_to_user",
+        "lines": "L830-L852",
+        "score": 2.98,
+        "geo_z": 2.2,
+        "spec_z": 4.43,
+        "lie_z": 2.64
+      },
+      {
+        "rank": 4,
+        "function": "xt_compat_target_to_user",
+        "lines": "L1252-L1274",
+        "score": 2.83,
+        "geo_z": 2.2,
+        "spec_z": 4.43,
+        "lie_z": 2.05
+      },
+      {
+        "rank": 5,
+        "function": "xt_compat_target_from_user",
+        "lines": "L1224-L1249",
+        "score": 2.23,
+        "geo_z": 2.32,
+        "spec_z": 2.63,
+        "lie_z": 1.6
+      }
+    ]
+  }
+}

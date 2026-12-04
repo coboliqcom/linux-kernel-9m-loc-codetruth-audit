@@ -1,0 +1,118 @@
+# ============================================================================
+# C Hardening & Bug Hunting -- Courtesy of Cobol.IQ / Decode.IQ IT Team
+# DECODEIQ CODETRUTH ENGINE -- LINUX KERNEL MAINLINE (9.48M LOC) AUDIT
+# Repository : https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit
+# Target     : torvalds/linux @ 5dff0c81e94cd72d52bdfbb6044462c1be10f8d0
+# Engine     : DecodeIQ v0.9.1 (35 Rules, Zero-LLM, 100% Air-Gapped)
+# AWS Market : https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls
+# File Role  : Verbatim benchmark console outputs for 9.48M LOC (11,635 files) and 2.40M LOC (3,124 files) runs
+# ============================================================================
+
+# RUN 1: 9,480,912 LOC (11,635 files — fs, drivers/net, net, crypto, security, io_uring, mm, kernel)
+# Target: torvalds/linux @ 5dff0c81e94cd72d52bdfbb6044462c1be10f8d0
+
+=========================================================
+      DECODE.IQ - UNIVERSAL AST DECONSTRUCTION CORE      
+=========================================================
+[1/3] Scanning C/C++ project directory (non-destructive audit-only): "<linux-mainline-5dff0c81>"
+[2/3] Executing Tree-Sitter AST & 35-Rule CERT-C / EU-CRA / CWE-506 Scanner across all CPU cores...
+[3/3] Completed 11635 files (9480912 LOC) in 31668 ms (299385 LOC/s)...
+
+=====================================================================
+    DECODEIQ DETERMINISTIC C-HARDENER - PROJECT SUMMARY REPORT       
+=====================================================================
+  Project Path     : "<linux-mainline-5dff0c81>"
+  Files Scanned    : 11635
+  Files Hardened   : 0
+  Total Lines      : 9480912
+  Total Findings   : 111624
+  Severity Breakdown: 1690 Critical | 14071 High | 95863 Medium | 0 Low
+---------------------------------------------------------------------
+  Top 25 Hotspots (out of 11635 files scanned):
+  [ 1] drivers/net/ethernet/huawei/hinic/hinic_port.c          |  1418 LOC | 37 Crit / 0 High
+  [ 2] net/openvswitch/flow.c                                  |  1136 LOC | 23 Crit / 2 High
+  [ 3] fs/smb/client/cifssmb.c                                 |  6521 LOC | 22 Crit / 22 High
+  [ 4] drivers/net/wireless/marvell/mwifiex/cfg80211.c         |  4955 LOC | 18 Crit / 11 High
+  [ 5] net/bluetooth/mgmt.c                                    | 11328 LOC | 16 Crit / 2 High
+  [ 6] drivers/net/wireless/realtek/rtlwifi/base.c             |  2735 LOC | 16 Crit / 0 High
+  [ 7] fs/unicode/mkutf8data.c                                 |  3434 LOC | 15 Crit / 17 High
+  [ 8] drivers/net/wireless/rsi/rsi_91x_mgmt.c                 |  2268 LOC | 14 Crit / 3 High
+  [ 9] net/netfilter/nf_conntrack_h323_main.c                  |  1799 LOC | 14 Crit / 2 High
+  [10] drivers/net/ethernet/huawei/hinic/hinic_sriov.c         |  1364 LOC | 13 Crit / 4 High
+  [11] drivers/net/wireless/nxp/nxpwifi/sta_cmd.c              |  3393 LOC | 12 Crit / 7 High
+  [12] net/netfilter/x_tables.c                                |  2222 LOC | 12 Crit / 6 High
+  [13] drivers/net/wireless/marvell/mwifiex/init.c             |   719 LOC | 12 Crit / 0 High
+  [14] drivers/net/wireless/nxp/nxpwifi/init.c                 |   607 LOC | 12 Crit / 0 High
+  [15] drivers/net/wireless/nxp/nxpwifi/cfg80211.c             |  3952 LOC | 11 Crit / 13 High
+  [16] net/sctp/sm_make_chunk.c                                |  3950 LOC | 11 Crit / 3 High
+  [17] drivers/net/ethernet/intel/i40e/i40e_common.c           |  5256 LOC | 10 Crit / 5 High
+  [18] drivers/net/wireless/marvell/mwifiex/sta_cmd.c          |  2530 LOC | 10 Crit / 1 High
+  [19] drivers/net/wireless/st/cw1200/sta.c                    |  2390 LOC | 10 Crit / 0 High
+  [20] drivers/net/ethernet/mellanox/mlx4/en_netdev.c          |  3588 LOC | 9 Crit / 12 High
+  [21] drivers/net/wireless/realtek/rtw89/fw.c                 | 13583 LOC | 8 Crit / 6 High
+  [22] drivers/net/ethernet/mellanox/mlx5/core/cmd.c           |  2579 LOC | 8 Crit / 5 High
+  [23] drivers/net/ethernet/qlogic/qed/qed_sriov.c             |  5305 LOC | 8 Crit / 3 High
+  [24] drivers/net/wireless/marvell/mwifiex/sta_ioctl.c        |  1565 LOC | 8 Crit / 3 High
+  [25] kernel/events/core.c                                    | 15678 LOC | 8 Crit / 1 High
+=====================================================================
+  [SUCCESS] All 0 files processed. Deterministic memory safety enforced.
+=====================================================================
+
+
+[CRA-SARIF] SARIF 2.1.0 report written to: "<output_dir>/linux_10m.sarif"
+[CRA-PACK] EU CRA Annex I Evidence Pack written to: "<output_dir>/linux_10m_cra.md"
+TOTAL_WALL_MS=43025 EXIT=0
+
+# RUN 2: 2,398,947 LOC Core Subsystems (3,124 files — net, crypto, security, io_uring, mm, kernel)
+
+=========================================================
+      DECODE.IQ - UNIVERSAL AST DECONSTRUCTION CORE      
+=========================================================
+[1/3] Scanning C/C++ project directory (non-destructive audit-only): "<linux-mainline-5dff0c81>"
+[2/3] Executing Tree-Sitter AST & 35-Rule CERT-C / EU-CRA / CWE-506 Scanner across all CPU cores...
+[3/3] Completed 3124 files (2398947 LOC) in 7454 ms (321834 LOC/s)...
+
+=====================================================================
+    DECODEIQ DETERMINISTIC C-HARDENER - PROJECT SUMMARY REPORT       
+=====================================================================
+  Project Path     : "<linux-mainline-5dff0c81>"
+  Files Scanned    : 3124
+  Files Hardened   : 0
+  Total Lines      : 2398947
+  Total Findings   : 30988
+  Severity Breakdown: 412 Critical | 2763 High | 27813 Medium | 0 Low
+---------------------------------------------------------------------
+  Top 25 Hotspots (out of 3124 files scanned):
+  [ 1] net/openvswitch/flow.c                                  |  1136 LOC | 23 Crit / 2 High
+  [ 2] net/bluetooth/mgmt.c                                    | 11328 LOC | 16 Crit / 2 High
+  [ 3] net/netfilter/nf_conntrack_h323_main.c                  |  1799 LOC | 14 Crit / 2 High
+  [ 4] net/netfilter/x_tables.c                                |  2222 LOC | 12 Crit / 6 High
+  [ 5] net/sctp/sm_make_chunk.c                                |  3950 LOC | 11 Crit / 3 High
+  [ 6] kernel/events/core.c                                    | 15678 LOC | 8 Crit / 1 High
+  [ 7] net/ipv6/route.c                                        |  7055 LOC | 7 Crit / 1 High
+  [ 8] net/ipv4/route.c                                        |  3849 LOC | 7 Crit / 1 High
+  [ 9] net/bridge/br_stp.c                                     |   725 LOC | 7 Crit / 0 High
+  [10] net/openvswitch/flow_netlink.c                          |  3914 LOC | 6 Crit / 4 High
+  [11] net/core/flow_dissector.c                               |  2115 LOC | 6 Crit / 1 High
+  [12] net/netfilter/nft_set_rbtree.c                          |  1206 LOC | 6 Crit / 0 High
+  [13] crypto/testmgr.c                                        |  5723 LOC | 5 Crit / 1 High
+  [14] net/smc/smc_llc.c                                       |  2448 LOC | 5 Crit / 1 High
+  [15] security/selinux/selinuxfs.c                            |  2027 LOC | 5 Crit / 0 High
+  [16] net/sctp/auth.c                                         |  1058 LOC | 5 Crit / 0 High
+  [17] net/netfilter/nft_set_hash.c                            |   903 LOC | 5 Crit / 0 High
+  [18] net/mac80211/mlme.c                                     | 12043 LOC | 4 Crit / 12 High
+  [19] net/mac80211/wpa.c                                      |  1075 LOC | 4 Crit / 5 High
+  [20] net/xfrm/xfrm_user.c                                    |  4737 LOC | 4 Crit / 3 High
+  [21] security/smack/smackfs.c                                |  2954 LOC | 4 Crit / 0 High
+  [22] net/bridge/br_multicast.c                               |  5353 LOC | 4 Crit / 0 High
+  [23] kernel/power/swap.c                                     |  1720 LOC | 4 Crit / 0 High
+  [24] net/mac80211/util.c                                     |  4795 LOC | 3 Crit / 34 High
+  [25] net/wireless/nl80211.c                                  | 24396 LOC | 3 Crit / 28 High
+=====================================================================
+  [SUCCESS] All 0 files processed. Deterministic memory safety enforced.
+=====================================================================
+
+
+[CRA-SARIF] SARIF 2.1.0 report written to: "<output_dir>/linux_core_v2.sarif"
+[CRA-PACK] EU CRA Annex I Evidence Pack written to: "<output_dir>/linux_core_v2_cra.md"
+TOTAL_WALL_MS=10760 EXIT=0
